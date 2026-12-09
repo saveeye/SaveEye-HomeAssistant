@@ -1,17 +1,23 @@
 {
   "domain": "saveeye",
   "name": "SaveEye",
-  "version": "1.0.3",
-  "documentation": "https://github.com/saveeye/SaveEye-HomeAssistant",
-  "requirements": [],
-  "dependencies": [
-    "mqtt"
+  "categories": [
+    "energy.meters_monitoring"
   ],
   "codeowners": [
     "@saveeye"
   ],
+  "config_flow": true,
+  "connectivity": [
+    "mqtt"
+  ],
+  "dependencies": [
+    "mqtt"
+  ],
+  "documentation": "https://github.com/saveeye/SaveEye-HomeAssistant",
   "integration_type": "device",
   "iot_class": "local_push",
-  "config_flow": true,
-  "issue_tracker": "https://github.com/saveeye/SaveEye-HomeAssistant/issues"
+  "issue_tracker": "https://github.com/saveeye/SaveEye-HomeAssistant/issues",
+  "requirements": [],
+  "version": "1.1.0"
 }

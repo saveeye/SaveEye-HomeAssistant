@@ -4,6 +4,16 @@ All notable changes to this project are documented here.
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.1.0] - 2026-12-09
+
+### Added
+- Ready for the Home Assistant Marketplace (Home Assistant 2026.11+): `categories` (`energy.meters_monitoring`) and `connectivity` (`mqtt`) in the manifest, so the integration shows up under Energy and the MQTT filter.
+- hassfest validation workflow, required for the Marketplace catalog.
+
+### Changed
+- README install steps now cover the Marketplace, with a My Home Assistant install badge and a setup badge. GitHub-only install steps are hidden in the Marketplace.
+- Removed unused `filename` and `render_readme` keys from `hacs.json`.
+
 ## [1.0.3] - 2026-10-20
 
 ### Fixed
